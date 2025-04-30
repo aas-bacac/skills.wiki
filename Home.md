@@ -1,5 +1,5 @@
 # Under Development!
-This is a repository for skills astronomers might need, and in many cases already have, in order to transition into industries like data science and aerospace.
+This is a repository for skills astronomers might need, and in many cases already have, in order to transition into industries like data science and aerospace. For now we only have one page: [skills](Skills)!
  
 # TODO
 - clean up commit history
