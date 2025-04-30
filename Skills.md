@@ -6,14 +6,14 @@ For some skills on this list, we'll specifically call out the equivalent skills 
   - data analyst: data analysts generate reports and dashboards that inform high level business decisions. Data analysts are generally very familiar with SQL and building out metrics dashboards and conducting ad hoc reporting.
   - data scientist: data scientists do some data analytics as well as sophisticated statistics and machine learning in order to inform high level business decisions. Frequently analysis is "offline", i.e. done in batch to produce reports or for e.g. email campaigns.
   - applied scientist: applied scientists are similar to data scientists, but have more of a focus on machine learning and "online" activities like search ranking, homefeed personalization, and fraud. This often involves writing code that is ran in backend machine learning microservices in production.  Applied scientists occasionally publish their research.
-  - machine learning researcher: A focus on model tuning and new model development.  Frequently have PhDs in machine learning and publish their research.
+  - machine learning researcher: A focus on new novel uses of AI in modalities like text, audio, images, and video.  Frequently have PhDs in machine learning and publish their research.
   - machine learning engineer: A focus on the infrastructure surrounding machine learning: Can involve directly deploying model microservices and also working on the infrastructure and logic around these services like search indices, feature stores, etc.
 - SQL
   - astronomy equivalent: Create a SDSS-based sample of galaxies based on X, Y, and Z criteria to study A. Translate this to a sql-query to extract data from the SDSS online database.
   - industry: Create a sample of customers based on X, Y, and Z criteria to study A. Translate this to a sql-query to extract data from your company's database.
 - Metrics dashboards
-  - astronomy equivalent: Derive measurable quantities that directly probe the physics of object class X.  Report out these quantities to the astro community and draw conclusions about X.
-  - industry: Derive measurable quantities that directly probe the behavior of all customers or important subsets of customers.  Build a dashboard webpage that is automatically updated from your company's database to allow the company to make informed decision with real-time information.
+  - astronomy equivalent: Derive measurable quantities that probe the physics of object class X.  Report out these quantities to the astro community and draw conclusions about X.
+  - industry: Derive measurable quantities that a subset X of customers.  Build a dashboard webpage that is automatically updated from your company's database to allow the company to make informed decision about X.
 - Machine Learning
   - evaluation: data splitting, metrics for classification, ranking, and regression.
   - [time series forecasting](https://en.wikipedia.org/wiki/Forecasting)
