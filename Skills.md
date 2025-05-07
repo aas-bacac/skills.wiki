@@ -16,10 +16,10 @@ For some skills on this list, we'll specifically call out the equivalent skills 
 - Machine Learning
   - evaluation: data splitting, [metrics for classification, ranking, and regression](https://en.wikipedia.org/wiki/Template:Machine_learning_evaluation_metrics).
   - [time series forecasting](https://en.wikipedia.org/wiki/Forecasting)
-  - classical vs deep Learning
+  - classical vs deep learning
   - linear models
   - [tree-based models](https://en.wikipedia.org/wiki/Decision_tree_learning)
-  - deep Learning's particular success for images, video, text, and audio
+  - deep learning's particular success for images, video, text, and audio
   - when to use deep learning vs classical machine learning
   - generative AI for images, text, and audio (umbrella terms: "LLMs" or "Generative AI")
      - familiarity with basic prompting techniques and evaluations
@@ -33,17 +33,17 @@ For some skills on this list, we'll specifically call out the equivalent skills 
     - [Seasonality](https://en.wikipedia.org/wiki/Seasonality) gotchas
   - As discussed in the machine learning section, astronomers' expertise and intuition in statistical bias is particularly relevant here.
 - Software Engineering (this section is particularly relevant for machine learning engineers)
-  - Basic data structures and when to use them (lists, queues, stacks, hashmaps/dictionaries, trees).  The ability to solve simple problems using these data structures and reason about your solutions's time and space complexity (aka "[leetcoding](https://en.wikipedia.org/wiki/LeetCode)").
+  - Basic data structures and when to use them (lists, queues, stacks, hashmaps/dictionaries, trees).  The ability to solve simple problems using these data structures and reason about your solution's time and space complexity (aka "[leetcoding](https://en.wikipedia.org/wiki/LeetCode)").
   - basic pros/cons and uses of compiled languages (e.g. C++, Java) vs interpreted languages (Python). Be able to give a basic outline for why Python has become so popular for machine learning and scientific computing.
 
 ## Aerospace
 - Communication
    - able to communicate complicated technical information to audiences that do not need to know the details but do need to understand the implications. This also includes the ability to summarize the technical details.
-   - being able to modify your communication techniques to reach your audience – pictures & diagrams vs. stories; powerpoint vs. verbal information; email vs. phone calls; etc.
+   - being able to modify your communication techniques to reach your audience – pictures & diagrams vs. stories; PowerPoint vs. verbal information; email vs. phone calls; etc.
 - Teamwork: rarely are you an individual contributor, but rather part of a team that needs to work together
 - Recommendation-making
    - based on the technical information, being able to make a recommendation for how best to proceed.
    - This not necessarily a skill learned in school, but becomes crucial in business contexts where schedule, budget, and the technical solution are all important to the ‘customer’.
 - Decision-making: comfortable working in uncertainty and making decisions with limited information
-- Software: Python, Matlab
+- Software: Python, MATLAB
 - Modeling Techniques: modeling to show relationships between measurables and desired quantities (this could be Monte Carlo model for statistics, Signal-to-Noise model, throughput model, or other optical system model, or other types of models to show relationships)
