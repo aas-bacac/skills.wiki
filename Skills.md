@@ -27,7 +27,7 @@ For some skills on this list, we'll specifically call out the equivalent skills 
   - astronomy equivalents: Straightforward ML applied to science (e.g. [ML-based photometric redshift estimation](https://en.wikipedia.org/wiki/Photometric_redshift)). Many astronomical analyses involve parameter estimation via something like curve-fitting, which can usually be re-cast as "machine learning" with appropriate caveats!  Astronomers' expertise in statistical bias is particularly relevant for thinking about machine learning datasets
 - [AB testing and statistics more generally](https://en.wikipedia.org/wiki/A/B_testing)
   - pros and cons of AB testing vs simple metrics monitoring
-  - basic AB testing statistics
+  - basic AB testing statistics (all of which will be familiar to most astronomers)
     - p-values, t-test, etc
     - power analysis
     - [Seasonality](https://en.wikipedia.org/wiki/Seasonality) gotchas
