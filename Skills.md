@@ -1,5 +1,17 @@
 # Skills astronomers may need to transition outside of academia
 For some skills on this list, we'll specifically call out the equivalent skills astronomers generally already know along with these skills' industry analogues.  We use "industry" here to mean positions/fields that are outside of academia like those in tech, industry, government, etc.
+
+## General
+These skills are applicable to many disciplines.  In some cases you'll find these skills duplicated or expanded upon in other sections.
+- technical communication and collaboration
+  - collaborative software development
+  - public speaking and presentations
+  - technical writing
+  - project management
+  - astronomy equivalents: Working with large international collaborations on data reduction software, simulations, and hardware issues in order to scientific conclusions about how the universe works.
+- mathematical modeling and statistics
+- software development
+
 ## Data Science
 - A note on data science subdisciplines: we're using "data science" as an umbrella term for a spectrum of subdisciplines.  These subdisciplines heavily overlap, and their definitions can vary significantly between companies.
   - data analyst: data analysts generate reports and dashboards that inform high-level business decisions. Data analysts are generally very familiar with SQL and building out metrics dashboards and conducting ad hoc reporting.
