@@ -36,10 +36,10 @@ These skills are applicable to many disciplines.  In some cases you'll find thes
   - generative AI for images, text, and audio (umbrella terms: "LLMs" or "Generative AI")
      - familiarity with basic prompting techniques and evaluations
      - Understanding of pros and cons of prompted LLMs vs small fine-tuned models
-  - astronomy equivalents: Straightforward ML applied to science (e.g. [ML-based photometric redshift estimation](https://en.wikipedia.org/wiki/Photometric_redshift)). Many astronomical analyses involve parameter estimation via something like curve-fitting, which can usually be re-cast as "machine learning" with appropriate caveats!  Astronomers' expertise in statistical bias is particularly relevant for thinking about machine learning datasets
+  - astronomy equivalents: Straightforward ML applied to science (e.g. [ML-based photometric redshift estimation](https://en.wikipedia.org/wiki/Photometric_redshift)). Many astronomical analyses involve parameter estimation via something like curve-fitting, which can usually be re-cast as "machine learning" with appropriate caveats!  Astronomers' expertise in statistical bias is particularly relevant for thinking about machine learning datasets.  Example: Astronomers are good at guessing what the shortcomings of ML-based photometric redshift estimation are like lack of high-z training data, Malmquist bias, etc. This same skill applies to thinking about industry ML problems like fraud, recommendation, and search.
 - [AB testing and statistics more generally](https://en.wikipedia.org/wiki/A/B_testing)
   - pros and cons of AB testing vs simple metrics monitoring
-  - basic AB testing statistics (all of which will be familiar to most astronomers)
+  - basic AB testing statistics
     - p-values, t-test, etc
     - power analysis
     - [Seasonality](https://en.wikipedia.org/wiki/Seasonality) gotchas
