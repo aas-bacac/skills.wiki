@@ -3,14 +3,21 @@ For some skills on this list, we'll specifically call out the equivalent skills 
 
 ## General
 These skills are applicable to many disciplines.  In some cases you'll find these skills duplicated or expanded upon in other sections.
-- technical communication and collaboration
+- teamwork, or technical communication and collaboration
   - collaborative software development
   - public speaking and presentations
-  - technical writing
+  - technical writing and documentation
   - project management
   - astronomy equivalents: Working with large international collaborations on data reduction software, simulations, and hardware issues in order to scientific conclusions about how the universe works.
+- Continuous learning
 - mathematical modeling and statistics
 - software development
+- business acumen
+  - big picture thinking
+  - industry equivalent: bottom line business
+  - astronomy equivalent: understanding what moves a scientific field forward.  e.g. Writing a NSF proposal.  How does the field/NSF think about telescope time. 
+  - Placeholder for more edits!!!
+  - Evaluate proposals/projects
 
 ## Data Science
 - A note on data science subdisciplines: we're using "data science" as an umbrella term for a spectrum of subdisciplines.  These subdisciplines heavily overlap, and their definitions can vary significantly between companies.
@@ -49,6 +56,7 @@ These skills are applicable to many disciplines.  In some cases you'll find thes
   - basic pros/cons and uses of compiled languages (e.g. C++, Java) vs interpreted languages (Python). Be able to give a basic outline for why Python has become so popular for machine learning and scientific computing.
 
 ## Aerospace
+- Common jobs for astronomers in aerospace: systems engineer, test engineer
 - Communication
    - able to communicate complicated technical information to audiences that do not need to know the details but do need to understand the implications. This also includes the ability to summarize the technical details.
    - being able to modify your communication techniques to reach your audience – pictures & diagrams vs. stories; PowerPoint vs. verbal information; email vs. phone calls; etc.
